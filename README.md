@@ -1,6 +1,6 @@
 # DF-MoE: Generalizable Deepfake Detection via Multimodal Sparse Mixture-of-Experts
 
-Accepted at The British Machine Vision Conference (BMVC) 2026.
+Accepted at The British Machine Vision Conference (BMVC) 2026. Read the [full paper](https://bmvc2026.bmva.org/proceedings/papers/paper_01131/).
 
 ![Pipeline figure](assets/figure.png)
 
