@@ -25,7 +25,7 @@ Bibtex:
 @inproceedings{hondru-BMVC-2026,
   title={DF-MoE: Generalizable Deepfake Detection via Multimodal Sparse Mixture-of-Experts},
   author={Vlad Hondru, Florinel Alin Croitoru, Iuliana Georgescu, A. Sophia Koepke, Radu Tudor Ionescu},
-  booktitle={2026 The British Machine Vision Conference (BMVC)},
+  booktitle={The British Machine Vision Conference (BMVC)},
   year={2026}
 }
 ```
